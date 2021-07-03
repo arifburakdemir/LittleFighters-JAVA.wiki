@@ -1,1 +1,5 @@
-# Camera Manager Kurulumu
+# CameraManager Kurulumu
+
+# Kameraya Takip Atama
+
+
